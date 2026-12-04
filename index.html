@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Gym Name</title>
+  <style>
+    :root {
+      --concrete: #ebe7df;
+      --ink: #161616;
+      --iron: #1f3a5f;
+      --chalk: #d9a21b;
+      --muted: #5b5b5b;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--concrete);
+      color: var(--ink);
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      font-size: 1.05rem;
+      line-height: 1.6;
+    }
+
+    h1, h2, h3, .name, .price {
+      font-family: "Arial Black", Impact, Arial, sans-serif;
+      line-height: 1.1;
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--chalk);
+      outline-offset: 3px;
+    }
+
+    header {
+      background: var(--ink);
+      color: var(--concrete);
+      padding: 1.25rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .name { font-size: 1.2rem; }
+
+    nav a {
+      color: var(--concrete);
+      margin-left: 1.25rem;
+      text-decoration: none;
+    }
+
+    nav a:hover { text-decoration: underline; }
+
+    .hero {
+      background: var(--iron);
+      color: #fff;
+      padding: 4.5rem 1.25rem;
+    }
+
+    .hero-inner { max-width: 960px; margin: 0 auto; }
+
+    .hero h2 {
+      font-size: clamp(2.2rem, 7vw, 4.2rem);
+      max-width: 14ch;
+    }
+
+    .hero p {
+      margin-top: 1rem;
+      max-width: 40ch;
+      font-size: 1.15rem;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 1.75rem;
+      background: var(--chalk);
+      color: var(--ink);
+      padding: 0.85rem 1.5rem;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    section {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 3.5rem 1.25rem;
+    }
+
+    section h2 {
+      font-size: clamp(1.6rem, 4vw, 2.2rem);
+      margin-bottom: 1.5rem;
+    }
+
+    .class-list {
+      list-style: none;
+      border-top: 2px solid var(--ink);
+    }
+
+    .class-list li {
+      padding: 1rem 0;
+      border-bottom: 1px solid #bdb8ae;
+    }
+
+    .class-list h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .class-list p { color: var(--muted); }
+
+    .plan {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.25rem 1rem;
+      padding: 1.25rem 0;
+      border-top: 2px solid var(--ink);
+    }
+
+    .plan:last-child { border-bottom: 2px solid var(--ink); }
+
+    .plan h3 { font-size: 1.3rem; }
+
+    .plan .price {
+      font-size: 1.6rem;
+      color: var(--iron);
+    }
+
+    .plan p {
+      flex-basis: 100%;
+      color: var(--muted);
+    }
+
+    .visit dl {
+      display: grid;
+      grid-template-columns: max-content 1fr;
+      gap: 0.6rem 1.5rem;
+    }
+
+    .visit dt { font-weight: bold; }
+
+    footer {
+      background: var(--ink);
+      color: #bdb8ae;
+      padding: 1.5rem 1.25rem;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      header { flex-direction: column; align-items: flex-start; }
+      nav a { margin-left: 0; margin-right: 1rem; }
+      .visit dl { grid-template-columns: 1fr; }
+      .visit dt { margin-top: 0.6rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <span class="name">Your Gym Name</span> <!-- EDIT: your gym's name -->
+    <nav>
+      <a href="#classes">Classes</a>
+      <a href="#prices">Prices</a>
+      <a href="#visit">Visit</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <div class="hero-inner">
+      <h2>Train hard. Leave stronger.</h2> <!-- EDIT: your slogan -->
+      <p>Modern equipment, experienced coaches, and classes for every level.</p> <!-- EDIT -->
+      <a class="button" href="#visit">Join today</a>
+    </div>
+  </div>
+
+  <section id="classes">
+    <h2>Classes</h2>
+    <ul class="class-list">
+      <li>
+        <h3>Strength training</h3> <!-- EDIT: class names and descriptions -->
+        <p>Guided weight sessions to build muscle and confidence.</p>
+      </li>
+      <li>
+        <h3>Cardio blast</h3>
+        <p>High-energy intervals that boost your endurance.</p>
+      </li>
+      <li>
+        <h3>Yoga and stretch</h3>
+        <p>Flexibility and recovery for every fitness level.</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="prices">
+    <h2>Membership</h2>
+    <div class="plan">
+      <h3>Basic</h3>
+      <span class="price">$30 a month</span> <!-- EDIT: your real prices -->
+      <p>Gym floor access during opening hours.</p>
+    </div>
+    <div class="plan">
+      <h3>Standard</h3>
+      <span class="price">$50 a month</span>
+      <p>Everything in Basic, plus all group classes.</p>
+    </div>
+    <div class="plan">
+      <h3>Premium</h3>
+      <span class="price">$80 a month</span>
+      <p>Everything in Standard, plus two personal training sessions a month.</p>
+    </div>
+  </section>
+
+  <section id="visit" class="visit">
+    <h2>Visit us</h2>
+    <dl>
+      <dt>Address</dt>
+      <dd>123 Main Street, Your City</dd> <!-- EDIT: your address -->
+      <dt>Phone</dt>
+      <dd><a href="tel:+15551234567">(555) 123-4567</a></dd> <!-- EDIT: phone number -->
+      <dt>Email</dt>
+      <dd><a href="mailto:hello@yourgym.com">hello@yourgym.com</a></dd> <!-- EDIT: email -->
+      <dt>Hours</dt>
+      <dd>
+        Monday to Friday, 6 AM to 10 PM<br>
+        Saturday and Sunday, 8 AM to 6 PM <!-- EDIT: your opening hours -->
+      </dd>
+    </dl>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Your Gym Name</p> <!-- EDIT: your gym's name -->
+  </footer>
+
+</body>
+                                                                    </html>
+                                                                    
